@@ -9,7 +9,6 @@ class AVROperator {
   getMutations(file, source, visit) {
     const mutations = [];
 
-    var prevRange;
     var literalAddress = []; //Unique literal addresses
     var globalAddressNode = []; //All declared global addresses
     var functiondAddressNode = []; //All declared address within functions
